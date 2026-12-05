@@ -1,53 +1,76 @@
-# CTC Masonry Gallery 🎨
+=== CTC Masonry Gallery ===
+Contributors: ujw0l
+Donate link: https://www.paypal.com/donate/?hosted_button_id=VUJCB99MC6R48
+Tags: block, gallery, masonry, overlay, image-album
+Requires at least: 5.7.2
+Tested up to: 7.2
+Requires PHP: 7.4.9
+Stable tag: 2.8.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-**Contributors:** UjW0L  
-**Donate link:** https://www.paypal.com/donate/?hosted_button_id=VUJCB99MC6R48
-**Tags:** block, gallery, masonry, overlay, image-album  
-**Requires at least:** 5.8 
-**Tested up to:** 7.1
-**Requires PHP:** 7.4.9  
-**Stable tag:** 2.7.0  
-**License:** GPL V2
+Create refined masonry galleries in Gutenberg with hover enlargement, custom shadows, and a full-screen image viewer.
 
-## Description
+== Description ==
 
-CTC Gallery is a versatile WordPress plugin that lets you create stunning Masonry image galleries using the Gutenberg Block editor. Showcase your images in a dynamic grid layout and enhance their presentation with customizable options.
+CTC Masonry Gallery creates flowing image collections in the WordPress Gutenberg editor. Version 2.8.0 brings a refined editor, a polished image viewer, and more reliable image loading while preserving the existing gallery features and saved block markup.
 
-### Key Features:
-- **Masonry Layout 📸:** Create beautiful image galleries with a masonry grid.
-- **Modal View 🔍:** View images in a sleek modal window for a polished look.
-- **Customization Options ✨:** Apply box shadow effects, zoom on hover, and display images in an overlay.
-- **Flexible Settings ⚙️:** Adjust image size and gutter width with range controls in the block settings.
+### Key Features
+
+- **Masonry layout:** Images retain their proportions and arrange automatically as the gallery resizes.
+- **Refined editor:** A welcoming image-selection state, a live gallery preview, an image count, and a clear Edit gallery action.
+- **Grouped settings:** Layout, Interaction, and Appearance panels keep every existing control easy to find.
+- **Image viewer:** Browse thumbnails, navigate to the first or last image, zoom in or out, and play or pause a slideshow.
+- **Keyboard access:** Open the viewer with Enter or Space; use Left/Right to browse, Up/Down to zoom, and Escape to close. Tab stays within the viewer and focus returns to the selected image on close.
+- **Hover enlargement:** Optionally enlarge images on hover. Hover enlargement and the image viewer remain mutually exclusive.
+- **Custom shadows:** Adjust shadow size and color, including transparency.
+- **Flexible spacing:** Set image width from 1–100% and the gutter from 1–50 pixels.
+- **Reliable loading:** Cached, slow, and failed image loads no longer keep the entire gallery hidden.
+- **Existing galleries preserved:** No migration is needed; the original masonry and viewer libraries remain in the plugin.
 
 ### What's Next
 
 Explore my other WordPress projects:
 
-- [CTC Gallery 🎨](https://payhip.com/b/Orvxd/)  - Four unique premium galleries block in same plugin
-
-- [Gravity Forms Add-ons ](https://gfaddon.ujwolb.com.np/) 
-
+- [CTC Gallery 🎨](https://ujwol.gumroad.com/l/brrfn) - Four unique premium galleries block in same plugin
+- [Gravity Forms Add-ons](https://gfaddon.ujwolb.com.np/)
 - [CT Commerce Lite 🛒](https://wordpress.org/plugins/ctc-lite/) - A block-based eCommerce plugin.
 
+== Installation ==
 
-## Installation
+To install and activate CTC Masonry Gallery:
 
-To install and activate the CTC Gallery plugin, follow these steps:
-
-1. Upload the plugin files to the `/wp-content/plugins/ctc-gallery` directory, or install the plugin through the WordPress plugins screen directly.
+1. Upload the plugin files to the `/wp-content/plugins/masonry-gallery` directory, or install the plugin through the WordPress plugins screen directly.
 2. Activate the plugin through the 'Plugins' screen in WordPress.
 3. Go to the Post screen and look for the Masonry Gallery block in the Gutenberg section.
 4. Add the block to your post or page.
-5. Customize the image size and gutter width using the range control in the block settings.
+5. Use **Edit gallery** to add, remove, or reorder images in the media library.
+6. Adjust image width and spacing under **Layout**, choose hover enlargement or the viewer under **Interaction**, and configure shadows under **Appearance**.
+7. Save or publish the post to display the gallery.
 
-## Screenshots
+To update an existing installation, replace the plugin files with the new release. Existing galleries keep their images and settings.
 
-1. Gutenberg Block Interface 🖼️
-2. Block Settings Panel ⚙️
-3. Frontend Display Example 🌟
-4. Image Overlay View 🖌️
+== Screenshots ==
 
-## Changelog
+1. Refined Gutenberg gallery editor with a live masonry preview and collection details.
+2. Grouped Layout, Interaction, and Appearance settings alongside the gallery preview.
+3. A published masonry gallery with rounded image corners and balanced spacing.
+4. The full-screen image viewer with thumbnails, captions, navigation, zoom, and slideshow controls.
+5. The image-selection screen for starting a new collection.
+
+== Changelog ==
+
+### 2.8.0
+
+- Redesigned the editor with a refined empty state, gallery header, live preview, and collection details.
+- Organized all existing controls into Layout, Interaction, and Appearance panels.
+- Polished image corners and hover transitions while preserving the enlargement option.
+- Refined the existing overlay viewer with responsive controls, thumbnail selection, and a dark backdrop.
+- Added keyboard activation, dialog focus handling, accessible control names, and reduced-motion support.
+- Improved masonry initialization for cached, slow, and failed images, and fixed full-width layouts.
+- Fixed source-library exports so production rebuilds retain both original scripts.
+- Preserved saved block markup and existing gallery settings.
+- Updated project links and documentation.
 
 ### 2.7.0
 - Enhanced gallery display on image load 📥
@@ -71,13 +94,23 @@ To install and activate the CTC Gallery plugin, follow these steps:
 ### 1.0.0
 - Initial stable release 🚀
 
-## Frequently Asked Questions
+== Frequently Asked Questions ==
 
-**Q: How do I adjust the gutter width between images?**  
+**Q: How do I adjust the gutter width between images?**
 A: You can adjust the gutter width in the block settings under the Gutenberg editor.
 
-**Q: Can I customize the modal view?**  
-A: Yes, you can customize the modal view by configuring the settings in the block options.
+**Q: Can I customize the modal view?**
+A: Enable **Open in image viewer** in the Interaction panel. The viewer includes thumbnail navigation, zoom controls, and a slideshow.
 
-**Q: Where can I get support?**  
-A: For support or to report issues, please visit the [Support Forum](https://wordpress.org/support/plugin/ctc-gallery).
+**Q: Where can I get support?**
+A: For support or to report issues, please visit the [Support Forum](https://wordpress.org/support/plugin/block-for-masonry-gallery).
+== Development ==
+
+```sh
+npm ci
+npm run build
+npm run lint:js
+npm run lint:css
+```
+
+The `src/` directory contains the editable source. Commit the generated `build/` assets with source changes so the plugin can be installed without Node.js. The webpack adapter in `tooling/` exposes the classes from the existing `js-masonry` and `ctc-gallery-viewer` packages; both dependencies and all existing npm scripts are retained.
